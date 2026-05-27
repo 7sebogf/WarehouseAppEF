@@ -1,0 +1,32 @@
+﻿<Page x:Class="WarehouseAppEF.Pages.PageLogin"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Авторизация" Background="#F0F2F5">
+
+    <Grid>
+        <Border Width="400" Height="400" HorizontalAlignment="Center" VerticalAlignment="Center" 
+                Background="White" Padding="25">
+            <StackPanel>
+                <TextBlock Text="🏢" FontSize="48" HorizontalAlignment="Center"/>
+                <TextBlock Text="Добро пожаловать" FontSize="22" FontWeight="Bold" Foreground="#2C3E50" HorizontalAlignment="Center"/>
+                <TextBlock Text="Войдите в свой аккаунт" FontSize="12" Foreground="#6C757D" HorizontalAlignment="Center" Margin="0,0,0,25"/>
+
+                <TextBlock Text="Логин" FontSize="13" FontWeight="SemiBold"/>
+                <TextBox x:Name="txtLogin" Style="{StaticResource ModernTextBox}" Text="admin"/>
+
+                <TextBlock Text="Пароль" FontSize="13" FontWeight="SemiBold" Margin="0,10,0,0"/>
+                <PasswordBox x:Name="txtPassword" Style="{StaticResource ModernPasswordBox}" Password="admin123"/>
+
+                <Button Content="Войти" Style="{StaticResource PrimaryButton}" Click="LoginButton_Click" Margin="0,15,0,10"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                    <TextBlock Text="Нет аккаунта?" Foreground="#6C757D" VerticalAlignment="Center"/>
+                    <Button Content="Регистрация" Style="{StaticResource OutlineButton}" Padding="10,5" Margin="10,0,0,0" Click="RegisterButton_Click"/>
+                </StackPanel>
+
+                <TextBlock x:Name="txtError" Foreground="#DC3545" FontSize="12" TextAlignment="Center" 
+                           Margin="0,15,0,0" Visibility="Collapsed"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
